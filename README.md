@@ -25,4 +25,4 @@ JavaScript, TypeScript, Python, Dart, SQL · React, Next.js, Tailwind CSS, Flutt
 
 ### About me
 
-I studied Computer Science at the University of New York Tirana (UNYT). I also set up and fix computer systems for businesses. Outside work I play chess, around 2000 rapid on [Chess.com](https://www.chess.com/member/nurishkrelii).
+I have a B.Sc. in Computer Science from the University of New York Tirana (UNYT). I also set up and fix computer systems for businesses. Outside work I play chess, around 2000 rapid on [Chess.com](https://www.chess.com/member/nurishkrelii).
