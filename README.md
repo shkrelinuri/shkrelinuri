@@ -1,49 +1,28 @@
-# Hi there, I'm Nuri Shkreli 👋
+# Hi, I'm Nuri Shkreli
 
-**Backend & Software Developer | B.Sc. in Computer Science from UNYT (University of New York Tirana)**
+Backend and web developer in Tirana, Albania. I build web apps, APIs and websites for businesses.
 
-Based in **Tirana, Albania**, I specialize in designing and engineering robust web applications, reliable backend systems, and modern digital products.
+[Website](https://shkrelinuri.github.io) · [Portfolio](https://shkrelinuri.github.io/portfolio/) · [Email](mailto:nurishkreli5@gmail.com) · [Instagram](https://www.instagram.com/shkrelinuri/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-d5f36a?style=for-the-badge&logo=google-chrome&logoColor=black)](https://shkrelinuri.github.io/portfolio/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/shkrelinuri/)
-[![Chess.com](https://img.shields.io/badge/Chess.com-Play_Me-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white)](https://www.chess.com/member/nurishkrelii)
+### Projects
 
----
+- **[Endgame Chess](https://github.com/shkrelinuri/Chess-game)**: play against Stockfish or a live opponent. The server checks every online move and runs the clocks. Next.js, TypeScript, Socket.IO.
+- **[Online Store](https://github.com/shkrelinuri/Online-store)**: clothing store prototype with accounts, cart and Stripe checkout. React, Express, MongoDB.
+- **[Proxy Provider](https://github.com/shkrelinuri/proxy-provider)**: customer and admin dashboards with billing and usage tracking. React, Node.js, Redis, Docker.
+- **[Face Analysis](https://github.com/shkrelinuri/face-analysis)**: portrait app with an optional AI report. React, Capacitor, Node.js.
+- **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)**: ten chess puzzles that estimate your level. Next.js, Supabase.
+- **[Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)**: the Albanian card game Murlan, online. In progress. Flutter, Socket.IO.
 
-### 👨‍💻 About Me
+### Live sites
 
-- 🎓 **Education:** Bachelor of Science in **Computer Science** at **University of New York Tirana (UNYT)**.
-- 💻 **Focus:** Backend architectures, full-stack web applications, RESTful APIs, and database design.
-- 🛠️ **Systems & IT:** Experienced with computer systems maintenance, cloud/network setups, and IT infrastructure for businesses.
-- 🚀 **Currently Building:** High-performance web applications, multiplayer game architectures, and practical SaaS tools.
-- 📬 **Contact:** [nurishkreli5@gmail.com](mailto:nurishkreli5@gmail.com)
+- [Purity](https://shkrelinuri-purify.vercel.app): habit tracker with a Quran reader
+- [Beauty Krijimi](https://beauty-krijimi.vercel.app): concept site for a beauty salon in Shkodër
+- [Blerdent](https://blerdent-website.vercel.app): concept site for a dental clinic in Lezhë
 
----
+### What I use
 
-### 🛠️ Tech Stack & Skills
+JavaScript, TypeScript, Python, Dart, SQL · React, Next.js, Tailwind CSS, Flutter · Node.js, Express, Socket.IO · PostgreSQL, MongoDB, Supabase, Redis, Docker
 
-- **Languages:** JavaScript (ES6+), TypeScript, Python, Dart, SQL, HTML5, CSS3, etc.
-- **Frontend & Frameworks:** React, Next.js, Vite, Tailwind CSS, Flutter
-- **Backend & Realtime:** Node.js, Express, REST APIs, WebSockets, Socket.IO
-- **Databases & Tools:** PostgreSQL, Supabase, Redis, Git, GitHub Actions, Docker
-- **Engines & Analysis:** Stockfish chess engine integration, Capacitor mobile wrappers
+### About me
 
----
-
-### 📌 Featured Projects
-
-- 🛒 **[Online Store](https://github.com/shkrelinuri/Online-store)** — Full-stack e-commerce experience with dedicated React client, product catalog, and backend services.
-- ♟️ **[Endgame Chess](https://github.com/shkrelinuri/Chess-game)** — Cross-platform chess application with local Stockfish engine integration and server-authoritative live matchmaking.
-- 🧠 **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)** — Tactical puzzle assessment evaluating pattern recognition and rating bands using chess.js and Supabase.
-- 🎵 **[Music App](https://github.com/shkrelinuri/music-app)** — Responsive browser-based music player with playlist curation, audio streaming controls, and modern UI.
-- 👤 **[Face Analysis Software](https://github.com/shkrelinuri/face-analysis)** — Portrait-analysis web app built with React, Vite, and Capacitor focusing on user privacy.
-- 🃏 **[Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)** — Multiplayer card game inspired by Albanian Murlan rules with Node.js/Socket.IO server architecture.
-
----
-
-### Hobbies and interest
-Chess enthusiast. 
-- Chess.com username: nurishkrelii
-- chess.com rapid rating: 2000
-- chess.com bullet: 1800 - 2000, blitz: 1800-1950
-  
+I studied Computer Science at the University of New York Tirana (UNYT). I also set up and fix computer systems for businesses. Outside work I play chess, around 2000 rapid on [Chess.com](https://www.chess.com/member/nurishkrelii).
