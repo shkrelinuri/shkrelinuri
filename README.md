@@ -5,7 +5,6 @@
 Based in **Tirana, Albania**, I specialize in designing and engineering robust web applications, reliable backend systems, and modern digital products.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-d5f36a?style=for-the-badge&logo=google-chrome&logoColor=black)](https://shkrelinuri.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/shkrelinuri/)
 [![Chess.com](https://img.shields.io/badge/Chess.com-Play_Me-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white)](https://www.chess.com/member/nurishkrelii)
 
@@ -41,14 +40,6 @@ Based in **Tirana, Albania**, I specialize in designing and engineering robust w
 - 🃏 **[Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)** — Multiplayer card game inspired by Albanian Murlan rules with Node.js/Socket.IO server architecture.
 
 ---
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shkrelinuri&show_icons=true&theme=tokyonight&hide_border=true" alt="Nuri Shkreli's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shkrelinuri&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
 
 ### Hobbies and interest
 Chess enthusiast. 
