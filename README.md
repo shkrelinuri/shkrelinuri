@@ -16,6 +16,7 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 ### Live sites
 
 - [Endgame Chess](https://shkrelinuri.github.io/chess/): play against Stockfish in the browser
+- [Chess Talent Estimator](https://shkrelinuri.github.io/chess-quiz/): ten checkmate puzzles and a rating estimate
 - [Purity](https://shkrelinuri-purify.vercel.app): habit tracker with a Quran reader
 - [Beauty Krijimi](https://beauty-krijimi.vercel.app): concept site for a beauty salon in Shkodër
 - [Blerdent](https://blerdent-website.vercel.app): concept site for a dental clinic in Lezhë
