@@ -7,7 +7,7 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 ### Projects
 
 - **[Endgame Chess](https://github.com/shkrelinuri/Chess-game)**: play against Stockfish or a live opponent. The server checks every online move and runs the clocks. Next.js, TypeScript, Socket.IO.
-- **[Online Store](https://github.com/shkrelinuri/Online-store)**: clothing store prototype with accounts, cart and Stripe checkout. React, Express, MongoDB.
+- **[Online Store](https://github.com/shkrelinuri/Online-store)**: clothing shop with stock by size, Stripe checkout, order tracking and an owner side. React, Express, MongoDB.
 - **[Proxy Provider](https://github.com/shkrelinuri/proxy-provider)**: customer and admin dashboards with billing and usage tracking. React, Node.js, Redis, Docker.
 - **[FaceScore](https://github.com/shkrelinuri/face-analysis)**: measures a face from a front and a side photo and compares it with published averages. React, TypeScript, MediaPipe.
 - **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)**: ten chess puzzles that estimate your level. Next.js, Supabase.
@@ -15,6 +15,7 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 
 ### Live sites
 
+- [North / Form](https://shkrelinuri.github.io/store/): the online store as a demo, with a pretend payment and the owner side
 - [Endgame Chess](https://shkrelinuri.github.io/chess/): play against Stockfish in the browser
 - [Chess Talent Estimator](https://shkrelinuri.github.io/chess-quiz/): ten checkmate puzzles and a rating estimate
 - [FaceScore](https://shkrelinuri.github.io/facescore/): 74 measurements of the face and skull, four pillars and one score out of 10
