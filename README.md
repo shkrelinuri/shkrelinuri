@@ -9,7 +9,7 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 - **[Endgame Chess](https://github.com/shkrelinuri/Chess-game)**: play against Stockfish or a live opponent. The server checks every online move and runs the clocks. Next.js, TypeScript, Socket.IO.
 - **[Online Store](https://github.com/shkrelinuri/Online-store)**: clothing store prototype with accounts, cart and Stripe checkout. React, Express, MongoDB.
 - **[Proxy Provider](https://github.com/shkrelinuri/proxy-provider)**: customer and admin dashboards with billing and usage tracking. React, Node.js, Redis, Docker.
-- **[FaceScore](https://github.com/shkrelinuri/face-analysis)**: checks portrait photos with a face model that runs in the browser. React, TypeScript, MediaPipe.
+- **[FaceScore](https://github.com/shkrelinuri/face-analysis)**: measures a face from a front and a side photo and compares it with published averages. React, TypeScript, MediaPipe.
 - **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)**: ten chess puzzles that estimate your level. Next.js, Supabase.
 - **[Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)**: the Albanian card game Murlan, online. In progress. Flutter, Socket.IO.
 
@@ -17,7 +17,7 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 
 - [Endgame Chess](https://shkrelinuri.github.io/chess/): play against Stockfish in the browser
 - [Chess Talent Estimator](https://shkrelinuri.github.io/chess-quiz/): ten checkmate puzzles and a rating estimate
-- [FaceScore](https://shkrelinuri.github.io/facescore/): check a portrait photo before you post it
+- [FaceScore](https://shkrelinuri.github.io/facescore/): 22 face measurements and a harmony score
 - [Purity](https://shkrelinuri-purify.vercel.app): habit tracker with a Quran reader
 - [Beauty Krijimi](https://beauty-krijimi.vercel.app): concept site for a beauty salon in Shkodër
 - [Blerdent](https://blerdent-website.vercel.app): concept site for a dental clinic in Lezhë
