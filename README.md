@@ -15,13 +15,15 @@ Chess against Stockfish or a live opponent. The server checks every online move 
 **[FaceScore](https://github.com/shkrelinuri/face-analysis)** · [try it with a photo](https://shkrelinuri.github.io/facescore/)
 77 measurements of a face from a front and a side photo, compared with published studies. The photos are analysed on your own device. React, TypeScript, MediaPipe, Supabase.
 
+**[Resume Score](https://github.com/shkrelinuri/resume-score-app)** · [score a resume](https://shkrelinuri.github.io/resume-score/)
+Reads a PDF or Word resume in the browser, scores it out of 100, compares it with a job description and says what to fix first. Next.js, React, PDF.js.
+
 **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)** · [take the quiz](https://shkrelinuri.github.io/chess-quiz/)
 Ten checkmate puzzles, then an estimated rating band and a breakdown of what you solved. Next.js, Supabase, chess.js.
 
 ### More projects
 
 - **[Proxy Provider](https://github.com/shkrelinuri/proxy-provider)**: platform for selling proxy access, with dashboards, Stripe billing and usage limits. React, Node.js, MongoDB, Redis, Docker.
-- **[Resume Score](https://github.com/shkrelinuri/resume-score-app)**: scores a resume and suggests improvements. Next.js.
 - **[Purity](https://github.com/shkrelinuri/purify)**: habit tracker with a Quran reader ([open it](https://shkrelinuri-purify.vercel.app)). Next.js, TypeScript.
 - **[Lotus Fitness Gym](https://github.com/shkrelinuri/profitness-app)**: website and installable app for a gym in Tirana. Next.js, TypeScript.
 - **Concept websites**: [Blerdent](https://blerdent-website.vercel.app), a dental clinic in Lezhë, and [Beauty Krijimi](https://beauty-krijimi.vercel.app), a beauty salon in Shkodër.
