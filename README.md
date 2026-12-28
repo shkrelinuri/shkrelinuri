@@ -13,7 +13,7 @@ A clothing shop that works from both sides, for the customer and for the owner. 
 Chess against Stockfish or a live opponent. The server checks every online move and runs both clocks. Next.js, TypeScript, Socket.IO.
 
 **[FaceScore](https://github.com/shkrelinuri/face-analysis)** · [try it with a photo](https://shkrelinuri.github.io/facescore/)
-74 measurements of a face from a front and a side photo, compared with published studies. The photos are analysed on your own device. React, TypeScript, MediaPipe, Supabase.
+77 measurements of a face from a front and a side photo, compared with published studies. The photos are analysed on your own device. React, TypeScript, MediaPipe, Supabase.
 
 **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)** · [take the quiz](https://shkrelinuri.github.io/chess-quiz/)
 Ten checkmate puzzles, then an estimated rating band and a breakdown of what you solved. Next.js, Supabase, chess.js.
