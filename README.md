@@ -4,24 +4,28 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 
 [Website](https://shkrelinuri.github.io) · [Portfolio](https://shkrelinuri.github.io/portfolio/) · [Email](mailto:nurishkreli5@gmail.com) · [Instagram](https://www.instagram.com/shkrelinuri/)
 
-### Projects
+### Projects you can try now
 
-- **[Endgame Chess](https://github.com/shkrelinuri/Chess-game)**: play against Stockfish or a live opponent. The server checks every online move and runs the clocks. Next.js, TypeScript, Socket.IO.
-- **[Online Store](https://github.com/shkrelinuri/Online-store)**: clothing shop with stock by size, Stripe checkout, order tracking and an owner side. React, Express, MongoDB.
-- **[Proxy Provider](https://github.com/shkrelinuri/proxy-provider)**: customer and admin dashboards with billing and usage tracking. React, Node.js, Redis, Docker.
-- **[FaceScore](https://github.com/shkrelinuri/face-analysis)**: measures a face from a front and a side photo and compares it with published averages. React, TypeScript, MediaPipe.
-- **[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)**: ten chess puzzles that estimate your level. Next.js, Supabase.
-- **[Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)**: the Albanian card game Murlan, online. In progress. Flutter, Socket.IO.
+**[Online Store](https://github.com/shkrelinuri/Online-store)** · [open the shop](https://shkrelinuri.github.io/store/)
+A clothing shop that works from both sides, for the customer and for the owner. Stock is counted for each colour in each size, and two people can't buy the same last piece. React, Express, MongoDB, Stripe.
 
-### Live sites
+**[Endgame Chess](https://github.com/shkrelinuri/Chess-game)** · [play a game](https://shkrelinuri.github.io/chess/)
+Chess against Stockfish or a live opponent. The server checks every online move and runs both clocks. Next.js, TypeScript, Socket.IO.
 
-- [North / Form](https://shkrelinuri.github.io/store/): the online store as a demo, with a pretend payment and the owner side
-- [Endgame Chess](https://shkrelinuri.github.io/chess/): play against Stockfish in the browser
-- [Chess Talent Estimator](https://shkrelinuri.github.io/chess-quiz/): ten checkmate puzzles and a rating estimate
-- [FaceScore](https://shkrelinuri.github.io/facescore/): 74 measurements of the face and skull, four pillars and one score out of 10
-- [Purity](https://shkrelinuri-purify.vercel.app): habit tracker with a Quran reader
-- [Beauty Krijimi](https://beauty-krijimi.vercel.app): concept site for a beauty salon in Shkodër
-- [Blerdent](https://blerdent-website.vercel.app): concept site for a dental clinic in Lezhë
+**[FaceScore](https://github.com/shkrelinuri/face-analysis)** · [try it with a photo](https://shkrelinuri.github.io/facescore/)
+74 measurements of a face from a front and a side photo, compared with published studies. The photos are analysed on your own device. React, TypeScript, MediaPipe, Supabase.
+
+**[Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)** · [take the quiz](https://shkrelinuri.github.io/chess-quiz/)
+Ten checkmate puzzles, then an estimated rating band and a breakdown of what you solved. Next.js, Supabase, chess.js.
+
+### More projects
+
+- **[Proxy Provider](https://github.com/shkrelinuri/proxy-provider)**: platform for selling proxy access, with dashboards, Stripe billing and usage limits. React, Node.js, MongoDB, Redis, Docker.
+- **[Resume Score](https://github.com/shkrelinuri/resume-score-app)**: scores a resume and suggests improvements. Next.js.
+- **[Purity](https://github.com/shkrelinuri/purify)**: habit tracker with a Quran reader ([open it](https://shkrelinuri-purify.vercel.app)). Next.js, TypeScript.
+- **[Lotus Fitness Gym](https://github.com/shkrelinuri/profitness-app)**: website and installable app for a gym in Tirana. Next.js, TypeScript.
+- **Concept websites**: [Blerdent](https://blerdent-website.vercel.app), a dental clinic in Lezhë, and [Beauty Krijimi](https://beauty-krijimi.vercel.app), a beauty salon in Shkodër.
+- **[Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)**: the Albanian card game Murlan, online. At an early stage. Flutter, Node.js, Socket.IO.
 
 ### What I use
 
