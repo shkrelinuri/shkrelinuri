@@ -7,7 +7,7 @@ Backend and web developer in Tirana, Albania. I build web apps, APIs and website
 ### Projects you can try now
 
 **[Online Store](https://github.com/shkrelinuri/Online-store)** · [open the shop](https://shkrelinuri.github.io/store/)
-A clothing shop that works from both sides, for the customer and for the owner. Stock is counted for each colour in each size, and two people can't buy the same last piece. React, Express, MongoDB, Stripe.
+A clothing shop with 26 products, filters, a lookbook, checkout and order tracking, and an owner side to run it. Stock is counted for each colour in each size, and two people can't buy the same last piece. React, Express, MongoDB, Stripe.
 
 **[Endgame Chess](https://github.com/shkrelinuri/Chess-game)** · [play a game](https://shkrelinuri.github.io/chess/)
 Chess against Stockfish or a live opponent. The server checks every online move and runs both clocks. Next.js, TypeScript, Socket.IO.
