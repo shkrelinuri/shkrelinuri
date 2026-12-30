@@ -13,7 +13,7 @@ A clothing shop with 26 products, filters, a lookbook, checkout and order tracki
 Chess against Stockfish or a live opponent. The server checks every online move and runs both clocks. Next.js, TypeScript, Socket.IO.
 
 **[FaceScore](https://github.com/shkrelinuri/face-analysis)** · [try it with a photo](https://shkrelinuri.github.io/facescore/)
-85 measurements of a face from a front and a side photo, compared with the averages of real faces. The photos are analysed on your own device. React, TypeScript, MediaPipe, Supabase.
+98 measurements of a face from a front and a side photo, compared with the averages of real faces. The photos are analysed on your own device. React, TypeScript, MediaPipe, Supabase.
 
 **[Resume Score](https://github.com/shkrelinuri/resume-score-app)** · [score a resume](https://shkrelinuri.github.io/resume-score/)
 Reads a PDF or Word resume in the browser, scores it out of 100, compares it with a job description and says what to fix first. Next.js, React, PDF.js.
